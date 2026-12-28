@@ -1,0 +1,7 @@
+# Online Sales Analysis - Python Dependencies
+pandas>=2.0.0
+numpy>=1.24.0
+matplotlib>=3.7.0
+duckdb>=1.0.0
+Flask>=3.0.0
+Flask-Cors>=4.0.0

@@ -1,0 +1,221 @@
+{
+  "kpis": {
+    "total_orders": 240,
+    "total_units_sold": 518,
+    "total_revenue": 80567.85,
+    "avg_order_value": 335.7,
+    "avg_unit_price": 236.4,
+    "start_date": "2024-01-01 00:00:00",
+    "end_date": "2024-08-27 00:00:00"
+  },
+  "by_category": [
+    {
+      "category": "Electronics",
+      "orders": 40,
+      "units_sold": 66,
+      "total_revenue": 34982.41,
+      "revenue_share_pct": 43.42
+    },
+    {
+      "category": "Home Appliances",
+      "orders": 40,
+      "units_sold": 59,
+      "total_revenue": 18646.16,
+      "revenue_share_pct": 23.14
+    },
+    {
+      "category": "Sports",
+      "orders": 40,
+      "units_sold": 88,
+      "total_revenue": 14326.52,
+      "revenue_share_pct": 17.78
+    },
+    {
+      "category": "Clothing",
+      "orders": 40,
+      "units_sold": 145,
+      "total_revenue": 8128.93,
+      "revenue_share_pct": 10.09
+    },
+    {
+      "category": "Beauty Products",
+      "orders": 40,
+      "units_sold": 46,
+      "total_revenue": 2621.9,
+      "revenue_share_pct": 3.25
+    },
+    {
+      "category": "Books",
+      "orders": 40,
+      "units_sold": 114,
+      "total_revenue": 1861.93,
+      "revenue_share_pct": 2.31
+    }
+  ],
+  "by_region": [
+    {
+      "region": "North America",
+      "orders": 80,
+      "units_sold": 180,
+      "total_revenue": 36844.34,
+      "revenue_share_pct": 45.73
+    },
+    {
+      "region": "Asia",
+      "orders": 80,
+      "units_sold": 233,
+      "total_revenue": 22455.45,
+      "revenue_share_pct": 27.87
+    },
+    {
+      "region": "Europe",
+      "orders": 80,
+      "units_sold": 105,
+      "total_revenue": 21268.06,
+      "revenue_share_pct": 26.4
+    }
+  ],
+  "by_payment": [
+    {
+      "payment_method": "Credit Card",
+      "orders": 120,
+      "order_share_pct": 50.0,
+      "units_sold": 268,
+      "total_revenue": 51170.86
+    },
+    {
+      "payment_method": "PayPal",
+      "orders": 80,
+      "order_share_pct": 33.33,
+      "units_sold": 105,
+      "total_revenue": 21268.06
+    },
+    {
+      "payment_method": "Debit Card",
+      "orders": 40,
+      "order_share_pct": 16.67,
+      "units_sold": 145,
+      "total_revenue": 8128.93
+    }
+  ],
+  "monthly": [
+    {
+      "year_month": "2024-01",
+      "orders": 31,
+      "units_sold": 68,
+      "total_revenue": 14548.32,
+      "avg_order_value": 469.3
+    },
+    {
+      "year_month": "2024-02",
+      "orders": 29,
+      "units_sold": 77,
+      "total_revenue": 10803.37,
+      "avg_order_value": 372.53
+    },
+    {
+      "year_month": "2024-03",
+      "orders": 31,
+      "units_sold": 82,
+      "total_revenue": 12849.24,
+      "avg_order_value": 414.49
+    },
+    {
+      "year_month": "2024-04",
+      "orders": 30,
+      "units_sold": 65,
+      "total_revenue": 12451.69,
+      "avg_order_value": 415.06
+    },
+    {
+      "year_month": "2024-05",
+      "orders": 31,
+      "units_sold": 60,
+      "total_revenue": 8455.49,
+      "avg_order_value": 272.76
+    },
+    {
+      "year_month": "2024-06",
+      "orders": 30,
+      "units_sold": 61,
+      "total_revenue": 7384.55,
+      "avg_order_value": 246.15
+    },
+    {
+      "year_month": "2024-07",
+      "orders": 31,
+      "units_sold": 53,
+      "total_revenue": 6797.08,
+      "avg_order_value": 219.26
+    },
+    {
+      "year_month": "2024-08",
+      "orders": 27,
+      "units_sold": 52,
+      "total_revenue": 7278.11,
+      "avg_order_value": 269.56
+    }
+  ],
+  "top_products": [
+    {
+      "product_name": "Canon EOS R5 Camera",
+      "category": "Electronics",
+      "units_sold": 1,
+      "total_revenue": 3899.99
+    },
+    {
+      "product_name": "LG OLED TV",
+      "category": "Home Appliances",
+      "units_sold": 2,
+      "total_revenue": 2599.98
+    },
+    {
+      "product_name": "MacBook Pro 16-inch",
+      "category": "Electronics",
+      "units_sold": 1,
+      "total_revenue": 2499.99
+    },
+    {
+      "product_name": "Apple MacBook Pro 16-inch",
+      "category": "Electronics",
+      "units_sold": 1,
+      "total_revenue": 2399.0
+    },
+    {
+      "product_name": "iPhone 14 Pro",
+      "category": "Electronics",
+      "units_sold": 2,
+      "total_revenue": 1999.98
+    },
+    {
+      "product_name": "Peloton Bike",
+      "category": "Sports",
+      "units_sold": 1,
+      "total_revenue": 1895.0
+    },
+    {
+      "product_name": "HP Spectre x360 Laptop",
+      "category": "Electronics",
+      "units_sold": 1,
+      "total_revenue": 1599.99
+    },
+    {
+      "product_name": "Roomba i7+",
+      "category": "Home Appliances",
+      "units_sold": 2,
+      "total_revenue": 1599.98
+    },
+    {
+      "product_name": "Samsung Odyssey G9 Gaming Monitor",
+      "category": "Electronics",
+      "units_sold": 1,
+      "total_revenue": 1499.99
+    },
+    {
+      "product_name": "Samsung Galaxy Tab S8",
+      "category": "Electronics",
+      "units_sold": 2,
+      "total_revenue": 1499.98
+    }
+  ]
+}
